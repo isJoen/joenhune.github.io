@@ -14,7 +14,7 @@ export default defineConfig({
     nav: [],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/JoenHune' },
+      { icon: 'github', link: 'https://github.com/isJoen' },
     ],
 
     footer: {

@@ -12,13 +12,13 @@ layout: page
       Robotics engineer turned tech investor. 3 years at <strong>DJI</strong> building navigation and perception systems for consumer robots, now at <a href="https://alphaist.vc/" target="_blank"><strong>Alphaist Partners</strong></a> investing in robotics, intelligent hardware, and AI agent applications. Sun Yat-sen University alumnus and former <strong>RoboMaster</strong> team captain.
     </p>
     <div class="contact-links">
-      <a href="https://github.com/JoenHune" target="_blank">GitHub</a>
+      <a href="https://github.com/isJoen" target="_blank">GitHub</a>
       <a href="https://www.linkedin.com/in/yangkong/" target="_blank">LinkedIn</a>
       <a href="https://podcasts.apple.com/us/podcast/the-alphaist/id1854368018" target="_blank">Podcast</a>
     </div>
   </div>
   <div class="hero-photo" oncontextmenu="return false" ondragstart="return false">
-    <div class="photo-protected" style="background-image: url(/me.jpg)" role="img" aria-label="Yang Kong"></div>
+    <div class="photo-protected" style="background-image: url(/yang-kong.png)" role="img" aria-label="Yang Kong"></div>
   </div>
 </div>
 

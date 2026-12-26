@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vitepress dev docs",
-    "build": "vitepress build docs",
+    "build": "vitepress build docs && bash scripts/include-home.sh",
     "preview": "vitepress preview docs"
   },
   "devDependencies": {
