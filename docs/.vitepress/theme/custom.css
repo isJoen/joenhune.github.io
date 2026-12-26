@@ -92,12 +92,13 @@
 }
 
 .photo-protected {
+  display: block;
   width: 100%;
   padding-bottom: 130%;
   border-radius: 14px;
   border: 1px solid var(--vp-c-divider);
-  background-size: cover;
-  background-position: center;
+  overflow: hidden;
+  -webkit-touch-callout: none;
   user-select: none;
   -webkit-user-select: none;
   -webkit-user-drag: none;
@@ -105,6 +106,14 @@
   transition: border-color 0.3s ease;
   position: relative;
   z-index: 1;
+}
+
+.photo-protected img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* Radial glow behind photo — only visible at edges */

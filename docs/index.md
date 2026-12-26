@@ -18,7 +18,10 @@ layout: page
     </div>
   </div>
   <div class="hero-photo" oncontextmenu="return false" ondragstart="return false">
-    <div class="photo-protected" style="background-image: url(/yang-kong.png)" role="img" aria-label="Yang Kong"></div>
+    <picture class="photo-protected">
+      <source type="image/avif" srcset="/yang-kong-450.avif 450w, /yang-kong-800.avif 800w" sizes="(max-width: 640px) 180px, 220px" />
+      <img src="/yang-kong-450.webp" srcset="/yang-kong-450.webp 450w, /yang-kong-800.webp 800w" sizes="(max-width: 640px) 180px, 220px" width="800" height="1024" alt="Yang Kong" draggable="false" fetchpriority="high" />
+    </picture>
   </div>
 </div>
 
